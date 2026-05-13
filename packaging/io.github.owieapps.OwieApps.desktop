@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=OwieApps
+GenericName=Package Manager
+Comment=Manajer aplikasi & library terpadu untuk Linux
+Comment[id]=Manajer aplikasi & library terpadu untuk Linux
+Comment[en]=Unified application & library manager for Linux
+Exec=owieapps
+Icon=io.github.owieapps.OwieApps
+Terminal=false
+Categories=System;PackageManager;Settings;
+Keywords=package;manager;uninstall;remove;apt;flatpak;snap;pip;npm;
+StartupWMClass=io.github.owieapps.OwieApps
+StartupNotify=true

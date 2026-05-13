@@ -33,9 +33,27 @@ Di Linux Mint / Ubuntu:
 sudo apt install python3-gi gir1.2-gtk-4.0 gir1.2-adw-1 policykit-1
 ```
 
-## Menjalankan
+## Instalasi
+
+### Pakai `.deb` (Linux Mint / Ubuntu / Debian)
+
+Download `owieapps_*.deb` dari [Releases](https://github.com/xcdenunDEV/OwieApps/releases) lalu:
 
 ```bash
+sudo apt install ./owieapps_0.1.0_all.deb
+```
+
+Setelah terinstall, OwieApps muncul di menu aplikasi atau jalankan:
+
+```bash
+owieapps
+```
+
+### Jalankan dari source
+
+```bash
+git clone https://github.com/xcdenunDEV/OwieApps.git
+cd OwieApps
 ./run.sh
 ```
 
@@ -43,6 +61,14 @@ Atau:
 
 ```bash
 python3 -m owieapps
+```
+
+## Build `.deb` sendiri
+
+```bash
+sudo apt install dpkg-dev fakeroot rsync
+./packaging/build-deb.sh
+# Output: dist/owieapps_<version>_all.deb
 ```
 
 ## Struktur

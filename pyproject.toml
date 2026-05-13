@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "owieapps"
+version = "0.1.0"
+description = "Manajer aplikasi & library terpadu untuk Linux"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+    { name = "xcdenunDEV", email = "muhainunanwar218280048@gmail.com" },
+]
+keywords = ["package-manager", "apt", "flatpak", "snap", "pip", "npm", "linux", "gtk4", "libadwaita"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: X11 Applications :: GTK",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: System :: Software Distribution",
+]
+# PyGObject di Linux Mint biasanya sudah terpasang via APT (python3-gi),
+# jadi tidak dideklarasi sebagai dependency Python.
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/xcdenunDEV/OwieApps"
+Source = "https://github.com/xcdenunDEV/OwieApps"
+Issues = "https://github.com/xcdenunDEV/OwieApps/issues"
+
+[project.scripts]
+owieapps = "owieapps.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["owieapps*"]
+
+[tool.setuptools.package-data]
+owieapps = ["ui/style.css", "icons/hicolor/*/apps/*.png"]
